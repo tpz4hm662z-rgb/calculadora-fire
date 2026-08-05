@@ -1,3 +1,9 @@
+const CONFIG = {
+    herramienta: {
+        url: "https://tpz4hm662z-rgb.github.io/calculadora-fire/"
+    }
+};
+
 function calcularFire() {
     let patrimonioActual = Number(document.getElementById("patrimonioActual").value);
     let ahorroMensual = Number(document.getElementById("ahorroMensual").value);
